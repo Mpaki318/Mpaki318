@@ -6,7 +6,6 @@ I'm a final-year Information Systems student at the University of Pretoria with 
 
 I'm currently developing my knowledge in:
 - SQL
-- R
 - Python
 - Power BI
 - Database Management
